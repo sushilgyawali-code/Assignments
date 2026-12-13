@@ -49,8 +49,8 @@ if st.button("Predict"):
 
     st.success("Random Forest: Rs " + str(round(forest_price)) + " per kg")
     st.success("Neural Network: Rs " + str(round(float(nn_price))) + " per kg")
-    st.caption("Typical error on test data: Random Forest about Rs " + str(round(info["forest_mae"]))
-               + ", Neural Network about Rs " + str(round(info["nn_mae"])))
+    # st.caption("Typical error on test data: Random Forest about Rs " + str(round(info["forest_mae"]))
+    #            + ", Neural Network about Rs " + str(round(info["nn_mae"])))
 
 # 4. PRICE TREND (monthly average) OF THE CHOSEN COMMODITY
 st.subheader("Price trend: " + commodity)
